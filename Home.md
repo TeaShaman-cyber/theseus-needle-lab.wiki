@@ -10,5 +10,6 @@ Canonical experiment records, workflows, receipts, and versioned technical contr
 
 - [Terminology](Terminology)
 - [Research lifecycle](Research-Lifecycle)
+- [Experiment traceability](Experiment-Traceability)
 - [Repository](https://github.com/TeaShaman-cyber/theseus-needle-lab)
 - [Theseus program contract](https://github.com/TeaShaman-cyber/theseus-research)

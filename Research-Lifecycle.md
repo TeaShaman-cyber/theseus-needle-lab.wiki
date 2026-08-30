@@ -39,3 +39,7 @@ The tested hypothesis or candidate failed its declared criteria. Negative result
 The available evidence cannot support either acceptance or rejection without inventing certainty.
 
 The GitHub Project field **Research state** mirrors these states. Repository history and experiment receipts remain canonical; the Project and Wiki are coordination views.
+
+## Traceability
+
+Every experiment commit references its governing Issue, and every meaningful run is linked back to the exact commit. See [Experiment traceability](Experiment-Traceability).
